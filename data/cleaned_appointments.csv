@@ -1,0 +1,19 @@
+Appointment_ID,Patient_ID,Age,Gender,Department,Scheduled_Date,Appointment_Date,Lead_Time_Days,Lead_Time_Bucket,SMS_Reminder,No_Show
+A001,P101,34,F,Cardiology,2026-10-01,2026-10-01,0,Same Day,0,No
+A002,P102,58,M,Cardiology,2026-09-10,2026-10-02,22,8-30 Days,1,Yes
+A003,P103,27,F,Dermatology,2026-09-25,2026-10-02,7,1-7 Days,1,No
+A004,P104,45,M,Orthopedics,2026-08-20,2026-10-03,44,>30 Days,0,Yes
+A005,P105,62,F,Cardiology,2026-10-03,2026-10-03,0,Same Day,0,No
+A006,P106,19,M,Pediatrics,2026-09-15,2026-10-04,19,8-30 Days,1,Yes
+A007,P107,39,F,Dermatology,2026-09-28,2026-10-04,6,1-7 Days,1,No
+A009,P109,51,F,Orthopedics,2026-10-07,2026-10-05,0,Same Day,1,No
+A010,P110,29,F,General Medicine,2026-09-01,2026-10-06,35,>30 Days,0,Yes
+A011,P111,67,M,Cardiology,2026-09-18,2026-10-06,18,8-30 Days,1,No
+A012,P112,41,F,Dermatology,2026-09-30,2026-10-07,7,1-7 Days,1,No
+A013,P113,33,M,Orthopedics,2026-08-15,2026-10-08,54,>30 Days,0,Yes
+A015,P115,48,M,Cardiology,2026-09-05,2026-10-09,34,>30 Days,0,Yes
+A016,P116,24,F,Dermatology,2026-10-09,2026-10-09,0,Same Day,0,No
+A017,P117,55,M,General Medicine,2026-09-11,2026-10-10,29,8-30 Days,1,Yes
+A018,P118,37,F,Orthopedics,2026-10-02,2026-10-10,8,8-30 Days,1,No
+A019,P119,70,M,Cardiology,2026-08-28,2026-10-11,44,>30 Days,0,Yes
+A020,P120,31,F,General Medicine,2026-10-05,2026-10-12,7,1-7 Days,1,No
