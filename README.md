@@ -1,4 +1,4 @@
-https://public.tableau.com:9443/views/ClinicAppointmentNo-ShowAnalysis/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+https://public.tableau.com:views/ClinicAppointmentNo-ShowAnalysis/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 # Clinic Appointment No-Show Analysis
 
 An end-to-end healthcare data analytics project investigating the operational drivers behind patient appointment no-shows using **Python**, **SQL**, and **Tableau Public**.
